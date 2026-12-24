@@ -3,7 +3,7 @@
 ############################
 
 # 1. Import CSV & Excel + Missing Values
-data1 <- read.csv("data.csv")
+data1 <- read.csv("BTC_clean.csv")
 
 library(readxl)
 data2 <- read_excel("data.xlsx")
